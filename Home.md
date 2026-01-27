@@ -10,11 +10,13 @@ If first you must craft Rawblast furnace, you can craft it with 7 bricks and 1 f
 
 In second you must create a steel ingot, you can made it at the rawblast furnance that you already crafted and under it must be lava or fire or campfire, after you put raw iron in the first slot and coal in the second or vice versa Caution: raw iron not the ingot RAW IRON. After you click at the button "start" and wait 5 seconds and  you'll receive an steel ingot.
 
-After you must craft iron hammer or stell hamer it's the same but steel hammer is a little bit better here's the craft:
+After you must craft iron hammer or steel hamer it's the same but steel hammer is a little bit better here's the craft:
 
-Iron hammer <img width="532" height="234" alt="image" src="https://github.com/user-attachments/assets/b7884737-c3a4-425c-9486-f25be82fbb67" />
+Iron hammer 
+<img width="532" height="234" alt="image" src="https://github.com/user-attachments/assets/b7884737-c3a4-425c-9486-f25be82fbb67" />
 
-And steel hammer <img width="506" height="233" alt="image" src="https://github.com/user-attachments/assets/f7b1aa84-46d7-4410-a0e9-7ad26c6187e3" />
+And steel hammer 
+<img width="506" height="233" alt="image" src="https://github.com/user-attachments/assets/f7b1aa84-46d7-4410-a0e9-7ad26c6187e3" />
 
 After you can craft an iron plate and steel plate it's made of steel ingot and the hammer or iron ungot and hammer
 
