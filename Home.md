@@ -6,7 +6,9 @@ My name is Veniamin I'm from Ukraine, I'm 14 years old and I'm always was intere
 This mod was made with MCreator because i don't know Java. Bot I believe that I will learn this programming language!
 
 So about mod:
-If first you must craft Rawblast furnace, you can craft it with 7 bricks and 1 furnance!<img width="502" height="229" alt="image" src="https://github.com/user-attachments/assets/a94869a2-321f-4a0f-999e-9a18428784d1" />
+If first you must craft Rawblast furnace, you can craft it with 7 bricks and 1 furnance!
+
+<img width="502" height="229" alt="image" src="https://github.com/user-attachments/assets/a94869a2-321f-4a0f-999e-9a18428784d1" />
 
 In second you must create a steel ingot, you can made it at the rawblast furnance that you already crafted and under it must be lava or fire or campfire, after you put raw iron in the first slot and coal in the second or vice versa Caution: raw iron not the ingot RAW IRON. After you click at the button "start" and wait 5 seconds and  you'll receive an steel ingot.
 
