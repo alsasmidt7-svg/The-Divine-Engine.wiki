@@ -65,7 +65,7 @@ Or this
 
 <img width="1199" height="894" alt="image" src="https://github.com/user-attachments/assets/45cc9a02-fde4-4172-aee3-df1e5148ca7a" />
 
- Or you can spawm not far from another structure (I'm sorry it's litterally can fly don't pay attention to it please)
+ Or you can spawn not far from another structure (I'm sorry it's litterally can fly don't pay attention to it please)
 
 <img width="1278" height="927" alt="image" src="https://github.com/user-attachments/assets/009f61e7-0190-48f7-98d2-18edc19cf5d9" />
 
